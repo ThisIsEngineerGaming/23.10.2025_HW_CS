@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\pain\pain\bin\Debug\net8.0\pain.exe
+C:\Users\User\source\repos\pain\pain\bin\Debug\net8.0\pain.deps.json
+C:\Users\User\source\repos\pain\pain\bin\Debug\net8.0\pain.runtimeconfig.json
+C:\Users\User\source\repos\pain\pain\bin\Debug\net8.0\pain.dll
+C:\Users\User\source\repos\pain\pain\bin\Debug\net8.0\pain.pdb
+C:\Users\User\source\repos\pain\pain\obj\Debug\net8.0\pain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\pain\pain\obj\Debug\net8.0\pain.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\pain\pain\obj\Debug\net8.0\pain.AssemblyInfo.cs
+C:\Users\User\source\repos\pain\pain\obj\Debug\net8.0\pain.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\pain\pain\obj\Debug\net8.0\pain.dll
+C:\Users\User\source\repos\pain\pain\obj\Debug\net8.0\refint\pain.dll
+C:\Users\User\source\repos\pain\pain\obj\Debug\net8.0\pain.pdb
+C:\Users\User\source\repos\pain\pain\obj\Debug\net8.0\pain.genruntimeconfig.cache
+C:\Users\User\source\repos\pain\pain\obj\Debug\net8.0\ref\pain.dll
